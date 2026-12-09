@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "GitHub PR viewed ticks",
+  "version": "0.1.0",
+  "description": "Shows each file's Viewed state as a tickbox in the file tree of a GitHub pull request's Files changed page.",
+  "content_scripts": [
+    {
+      "matches": ["https://github.com/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

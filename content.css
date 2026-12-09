@@ -1,0 +1,18 @@
+.ghvt-box {
+  flex: none;
+  align-self: center;
+  width: 14px;
+  height: 14px;
+  margin: 0 6px 0 0;
+  accent-color: var(--bgColor-accent-emphasis, #0969da);
+  cursor: pointer;
+}
+
+.ghvt-box[data-ghvt-kind="dir"] {
+  cursor: default;
+}
+
+li[data-ghvt-viewed="true"] > .PRIVATE_TreeView-item-container .PRIVATE_TreeView-item-content-text,
+li[data-ghvt-viewed="true"] > .PRIVATE_TreeView-item-container .PRIVATE_TreeView-item-content-text a {
+  color: var(--fgColor-muted, #59636e) !important;
+}
