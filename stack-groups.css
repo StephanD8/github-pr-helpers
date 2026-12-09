@@ -1,0 +1,112 @@
+ul[data-ghph-stacks] {
+  display: flex;
+  flex-direction: column;
+}
+
+li[data-ghph-hidden] {
+  display: none !important;
+}
+
+li[data-ghph-member] {
+  padding-left: 28px;
+  background-image: linear-gradient(var(--borderColor-default, #d1d9e0), var(--borderColor-default, #d1d9e0));
+  background-repeat: no-repeat;
+  background-position: 15px 0;
+  background-size: 2px 100%;
+}
+
+.ghph-stack-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  padding: 8px 16px;
+  border-top: 1px solid var(--borderColor-muted, #d1d9e0b3);
+  background-color: var(--bgColor-muted, #f6f8fa);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ghph-toggle {
+  display: inline-flex;
+  flex: none;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--fgColor-muted, #59636e);
+  cursor: pointer;
+}
+
+.ghph-stack-header[data-ghph-collapsed] .ghph-toggle svg {
+  transform: rotate(-90deg);
+}
+
+.ghph-stack-icon {
+  display: inline-flex;
+  flex: none;
+  color: var(--fgColor-done, #8250df);
+}
+
+.ghph-title {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ghph-title a {
+  color: var(--fgColor-default, #1f2328);
+}
+
+.ghph-meta {
+  color: var(--fgColor-muted, #59636e);
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.ghph-progress {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 8px;
+  color: var(--fgColor-muted, #59636e);
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.ghph-bar {
+  display: inline-flex;
+  gap: 2px;
+}
+
+.ghph-bar span {
+  width: 12px;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--borderColor-default, #d1d9e0);
+}
+
+.ghph-bar span.ghph-done {
+  background: var(--fgColor-done, #8250df);
+}
+
+li.ghph-placeholder[data-ghph-member] {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px 10px 44px;
+  border-top: 1px solid var(--borderColor-muted, #d1d9e0b3);
+  font-size: 14px;
+  opacity: 0.6;
+}
+
+.ghph-placeholder a {
+  min-width: 0;
+  overflow: hidden;
+  color: var(--fgColor-default, #1f2328);
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

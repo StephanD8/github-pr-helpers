@@ -1,13 +1,20 @@
 {
   "manifest_version": 3,
   "name": "GitHub PR viewed ticks",
-  "version": "0.1.0",
-  "description": "Shows each file's Viewed state as a tickbox in the file tree of a GitHub pull request's Files changed page.",
+  "version": "0.2.0",
+  "description": "Shows each file's Viewed state as a tickbox in a GitHub pull request's file tree, and groups stacked pull requests in the pull request list.",
+  "permissions": ["storage"],
   "content_scripts": [
     {
       "matches": ["https://github.com/*"],
-      "js": ["content.js"],
-      "css": ["content.css"],
+      "js": ["viewed-ticks.js"],
+      "css": ["viewed-ticks.css"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["https://github.com/*"],
+      "js": ["stack-groups.js"],
+      "css": ["stack-groups.css"],
       "run_at": "document_idle"
     }
   ]
