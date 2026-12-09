@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "GitHub PR viewed ticks",
+  "name": "GitHub PR helpers",
   "version": "0.2.0",
   "description": "Shows each file's Viewed state as a tickbox in a GitHub pull request's file tree, and groups stacked pull requests in the pull request list.",
   "permissions": ["storage"],

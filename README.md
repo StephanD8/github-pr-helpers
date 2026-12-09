@@ -1,4 +1,4 @@
-# GitHub PR viewed ticks
+# GitHub PR helpers
 
 An Edge (Chromium) extension with two small helpers for GitHub pull requests:
 
@@ -8,6 +8,9 @@ An Edge (Chromium) extension with two small helpers for GitHub pull requests:
 
 Both rely on GitHub's own stacks and Viewed state. The extension sends nothing anywhere except GitHub itself, and it
 stores only which stack groups you collapsed.
+
+This is an unofficial project, not affiliated with or endorsed by GitHub. It reads undocumented parts of GitHub's pages,
+so a GitHub update can break it until the selectors are fixed.
 
 ## Viewed ticks
 

@@ -105,7 +105,7 @@
           byPullRequest.set(member.number, group);
         }
       } catch (error) {
-        console.debug('[GitHub PR viewed ticks] Skipped a stack that failed to load', stack.url, error);
+        console.debug('[GitHub PR helpers] Skipped a stack that failed to load', stack.url, error);
       }
     });
     return byPullRequest;
@@ -125,7 +125,7 @@
         next.data = data;
       })
       .catch(error => {
-        console.debug('[GitHub PR viewed ticks] Could not load stacks', error);
+        console.debug('[GitHub PR helpers] Could not load stacks', error);
         next.data = next.data || new Map();
       })
       .finally(() => {
